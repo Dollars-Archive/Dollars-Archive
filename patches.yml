@@ -1,3 +1,13 @@
+mamiya-switch-kr-patch:
+  status: wip
+  discovery: platforms/switch/games/mamiya-a-shared-illusion-of-the-worlds-end.md
+  facts_source: https://dramaticcreate.com/mamiya/product.html
+  cover: https://cdn.suruga-ya.jp/database/pics_webp/game/109004902.jpg.webp
+  cover_source: https://www.suruga-ya.jp/product/detail/109004902
+  cover_type: Box - Front
+  cover_region: Japan
+  cover_caption: Nintendo Switch 일본 일반판 앞표지 (HAC-P-BTXUA)
+
 io-ps2-kr-patch:
   status: wip
   discovery: platforms/ps2/games/io.md
