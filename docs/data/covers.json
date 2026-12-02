@@ -56,6 +56,15 @@
     "region": "Japan",
     "fetched_at": "2026-10-04T21:34:16Z"
   },
+  "mamiya-switch-kr-patch": {
+    "input": "https://cdn.suruga-ya.jp/database/pics_webp/game/109004902.jpg.webp",
+    "source_page": "https://www.suruga-ya.jp/product/detail/109004902",
+    "discovery_page": null,
+    "source_image": "https://cdn.suruga-ya.jp/database/pics_webp/game/109004902.jpg.webp",
+    "image_type": "Box - Front",
+    "region": "Japan",
+    "fetched_at": "2026-12-02T15:52:58Z"
+  },
   "io-ps2-kr-patch": {
     "input": "https://raw.githubusercontent.com/Dollars-Archive/io-ps2-kr-patch/main/assets/cover.webp",
     "source_page": "https://psxdatacenter.com/psx2/images2/covers/GN-05015/GN-05015-F-ALL.html",

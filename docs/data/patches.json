@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T14:19:53Z",
+  "generated_at": "2026-12-02T15:52:58Z",
   "summary": {
-    "total": 20,
+    "total": 21,
     "released": 0,
-    "wip": 1,
+    "wip": 2,
     "completed": 19,
     "downloads": 2850
   },
@@ -1043,6 +1043,83 @@
         }
       },
       "distribution_stopped": true
+    },
+    {
+      "repo": "mamiya-switch-kr-patch",
+      "title": "마미야 - A Shared Illusion of the World's End -",
+      "original": "世界滅亡共有幻想マミヤ",
+      "series": "기타",
+      "platforms": [
+        "Switch"
+      ],
+      "genre": "다크 미스터리 비주얼 노벨",
+      "genre_full": "다크 미스터리 비주얼 노벨",
+      "developer": "Kenkou Land",
+      "publisher": "dramatic create (HuneX)",
+      "playtime": "",
+      "edition": "Nintendo Switch 정식판",
+      "release_jp": "2026-06-25",
+      "product_id": "010070002695C000",
+      "base_update": "v1.0.0",
+      "note": "",
+      "cover_caption": "Nintendo Switch 일본 일반판 앞표지 (HAC-P-BTXUA)",
+      "status": "wip",
+      "description": "Nintendo Switch판 마미야 비공식 한국어화 작업 기록",
+      "pushed_at": "2026-12-02T15:52:34Z",
+      "stars": 0,
+      "url": "https://github.com/Dollars-Archive/mamiya-switch-kr-patch",
+      "has_pages": false,
+      "topics": [
+        "korean-localization",
+        "kr-patch",
+        "switch"
+      ],
+      "guide_url": "",
+      "guide_status": null,
+      "latest_release": null,
+      "downloads": 0,
+      "assets": [],
+      "tools": [],
+      "discovery": "platforms/switch/games/mamiya-a-shared-illusion-of-the-worlds-end.md",
+      "discovery_match": "manual",
+      "walkthroughs": [],
+      "walkthrough_available": false,
+      "activity_at": "2026-12-02T15:52:34Z",
+      "scope": {
+        "title": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "ui": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "dialogue": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "image": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "video": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        }
+      },
+      "changelog": [],
+      "metadata_source": "https://github.com/Dollars-Archive/mamiya-switch-kr-patch/blob/main/README.md",
+      "downloads_current": 0,
+      "downloads_carried": 0,
+      "download_ledger": {},
+      "cover": "covers/mamiya-switch-kr-patch.webp",
+      "cover_source": "https://www.suruga-ya.jp/product/detail/109004902",
+      "cover_revision": "54ffaf3e1dec"
     },
     {
       "repo": "io-ps2-kr-patch",
@@ -2251,6 +2328,11 @@
       "repo": "Game-Localization-Discovery-Archive",
       "type": "no-description",
       "message": "관련 저장소 description이 비어 있습니다."
+    },
+    {
+      "repo": "mamiya-switch-kr-patch",
+      "type": "readme-form-invalid",
+      "message": "게임 정보의 플레이타임이 비어 있습니다."
     }
   ],
   "ledger_started_at": "2026-10-04T13:21:03Z"
