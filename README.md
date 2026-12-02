@@ -14,11 +14,11 @@ DOLLARS-WALKTHROUGH-REGISTRATION:END -->
 [공략집 모음](https://dollars-archive.github.io/Game-Walkthrough-Archive/)
 
 <!-- KR-PATCH-HUB:START -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/summary-dark.svg"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/summary-light.svg" alt="라이브러리 19개 · 작업 완료 17 · 작업 중 2 · 과거 다운로드 2,850회" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/summary-dark.svg"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/summary-light.svg" alt="라이브러리 20개 · 작업 완료 17 · 작업 중 3 · 과거 다운로드 2,850회" width="100%"></picture>
 
 ## 게임 라이브러리
 
-라이브러리 19개 · 작업 완료 17 · 작업 중 2 · 과거 다운로드 2,850회 · [검색·기종 필터로 찾아보기 →](<https://dollars-archive.github.io/Dollars-Archive/>)
+라이브러리 20개 · 작업 완료 17 · 작업 중 3 · 과거 다운로드 2,850회 · [검색·기종 필터로 찾아보기 →](<https://dollars-archive.github.io/Dollars-Archive/>)
 
 | 표지 | 게임 | 기종 | 장르 | 상태 | 버전 | 다운로드 | 바로가기 |
 | :---: | :--- | :---: | :--- | :---: | :---: | ---: | :--- |
@@ -29,6 +29,7 @@ DOLLARS-WALKTHROUGH-REGISTRATION:END -->
 | <a href="https://gamesdb.launchbox-app.com/games/details/114795-touhou-genso-wanderer-reloaded"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/touhou-genso-wanderer-reloaded-kr-patch.webp?v=69db0bbc25e9" width="48" alt="이상한 환상향 TOD -RELOADED- 표지"></a> | **이상한 환상향 TOD -RELOADED-** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-pc.svg" alt="PC" height="22"> <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-switch.svg" alt="Switch" height="22"> | 던전 RPG | 작업 완료 | v1.0 | — |  |
 | <a href="https://gamesdb.launchbox-app.com/games/details/374995-eve-ghost-enemies"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/eve-ghost-enemies-kr-patch.webp?v=b1ec897bac8d" width="48" alt="EVE ghost enemies 표지"></a> | **EVE ghost enemies** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-switch.svg" alt="Switch" height="22"> | 커맨드 선택식 ADV | 작업 완료 | v1.2.0 | — |  |
 | <a href="https://store-jp.nintendo.com/item/software/D70010000022322"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/eve-rebirth-terror-kr-patch.webp?v=ca43be11d6df" width="48" alt="EVE rebirth terror 표지"></a><br><sub>Switch eShop</sub> | **EVE rebirth terror** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-switch.svg" alt="Switch" height="22"> | 커맨드 선택식 ADV | 작업 완료 | v1.4.0 | — |  |
+| <a href="https://psxdatacenter.com/psx2/images2/covers/GN-05015/GN-05015-F-ALL.html"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/io-ps2-kr-patch.webp?v=0d8edb41f4da" width="48" alt="아이오 (I/O) 표지"></a><br><sub>PS2 일본 초회한정판 앞표지 (GN-05015)</sub> | **아이오 (I/O)** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-ps2.svg" alt="PS2" height="22"> | SF 미스터리 어드벤처 | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-wip.svg" alt="작업 중" height="22"> | — | **0** | [저장소](<https://github.com/Dollars-Archive/io-ps2-kr-patch>) |
 | <a href="https://store.steampowered.com/app/377670/"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/g-senjou-no-maou-steam-kr-patch.webp?v=b6c5f6881790" width="48" alt="G선상의 마왕 표지"></a> | **G선상의 마왕** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-pc.svg" alt="PC" height="22"> | 휴먼 드라마 ADV | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-wip.svg" alt="작업 중" height="22"> | — | **0** | [저장소](<https://github.com/Dollars-Archive/g-senjou-no-maou-steam-kr-patch>) |
 | <a href="https://gamesdb.launchbox-app.com/games/details/122056-twinkle-crusaders-gogo"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/twinkle-crusaders-gogo-kr-patch.webp?v=28cacbb2ec80" width="48" alt="트윙클☆크루세이더스 GoGo! 표지"></a> | **트윙클☆크루세이더스 GoGo!** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-psp.svg" alt="PSP" height="22"> | 학원 코미디 ADV + 타임라인 전술 배틀 | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-wip.svg" alt="작업 중" height="22"> | — | **0** | [저장소](<https://github.com/Dollars-Archive/twinkle-crusaders-gogo-kr-patch>) |
 | <a href="https://gamesdb.launchbox-app.com/games/details/165526-rebellions-secret-game-2nd-stage"><img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/docs/covers/rebellions-secret-game-2nd-stage-kr-patch.webp?v=e1b06950727a" width="48" alt="Rebellions: Secret Game 2nd Stage 표지"></a> | **Rebellions: Secret Game 2nd Stage** | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-psp.svg" alt="PSP" height="22"> | 서스펜스 ADV | <img src="https://raw.githubusercontent.com/Dollars-Archive/Dollars-Archive/main/assets/profile/badge-completed.svg" alt="작업 완료" height="22"> | — | **0** | [저장소](<https://github.com/Dollars-Archive/rebellions-secret-game-2nd-stage-kr-patch>) |
@@ -53,7 +54,7 @@ DOLLARS-WALKTHROUGH-REGISTRATION:END -->
 - [직접 제작한 공략집 모음](<https://dollars-archive.github.io/Game-Walkthrough-Archive/>) — Dollars Archive가 직접 작성한 게임 공략집
 - [HD texture pack 모음](<https://dollars-archive.github.io/HD-Texture-Pack-Archive/>) — 게임별 HD 텍스처 팩 아카이브
 
-<sub>자동 갱신: 2026-11-27 (KST) · 다운로드는 패치 첨부파일 기준</sub>
+<sub>자동 갱신: 2026-12-02 (KST) · 다운로드는 패치 첨부파일 기준</sub>
 
 <sub>누적 집계 시작일: 2026-10-04 (KST) · 매시간 갱신 · 집계 시작 전 삭제된 다운로드는 포함하지 않습니다.</sub>
 <!-- KR-PATCH-HUB:END -->

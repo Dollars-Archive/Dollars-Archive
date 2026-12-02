@@ -56,6 +56,15 @@
     "region": "Japan",
     "fetched_at": "2026-10-04T21:34:16Z"
   },
+  "io-ps2-kr-patch": {
+    "input": "https://raw.githubusercontent.com/Dollars-Archive/io-ps2-kr-patch/main/assets/cover.webp",
+    "source_page": "https://psxdatacenter.com/psx2/images2/covers/GN-05015/GN-05015-F-ALL.html",
+    "discovery_page": null,
+    "source_image": "https://raw.githubusercontent.com/Dollars-Archive/io-ps2-kr-patch/main/assets/cover.webp",
+    "image_type": "Box - Front",
+    "region": "Japan",
+    "fetched_at": "2026-12-02T10:00:29Z"
+  },
   "g-senjou-no-maou-steam-kr-patch": {
     "input": "https://raw.githubusercontent.com/Dollars-Archive/g-senjou-no-maou-steam-kr-patch/main/assets/cover.webp",
     "source_page": "https://store.steampowered.com/app/377670/",

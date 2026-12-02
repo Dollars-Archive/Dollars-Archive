@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-26T17:20:47Z",
+  "generated_at": "2026-12-02T10:00:29Z",
   "summary": {
-    "total": 19,
+    "total": 20,
     "released": 0,
-    "wip": 2,
+    "wip": 3,
     "completed": 17,
     "downloads": 2850
   },
@@ -1043,6 +1043,83 @@
         }
       },
       "distribution_stopped": true
+    },
+    {
+      "repo": "io-ps2-kr-patch",
+      "title": "아이오 (I/O)",
+      "original": "I/O（アイオー）",
+      "series": "기타",
+      "platforms": [
+        "PS2"
+      ],
+      "genre": "SF 미스터리 어드벤처",
+      "genre_full": "SF 미스터리 어드벤처",
+      "developer": "Regista",
+      "publisher": "GN Software",
+      "playtime": "약 40~45시간",
+      "edition": "PlayStation 2 일본판 (실제 원본 디스크 판본 확인 대기)",
+      "release_jp": "2006-01-26",
+      "product_id": "",
+      "base_update": "",
+      "note": "",
+      "cover_caption": "PS2 일본 초회한정판 앞표지 (GN-05015)",
+      "status": "wip",
+      "description": "PlayStation 2용 I/O (아이오) 비공식 한국어화 작업 기록",
+      "pushed_at": "2026-12-02T10:00:09Z",
+      "stars": 0,
+      "url": "https://github.com/Dollars-Archive/io-ps2-kr-patch",
+      "has_pages": false,
+      "topics": [
+        "korean-localization",
+        "kr-patch",
+        "ps2"
+      ],
+      "guide_url": "",
+      "guide_status": null,
+      "latest_release": null,
+      "downloads": 0,
+      "assets": [],
+      "tools": [],
+      "discovery": "platforms/ps2/games/io.md",
+      "discovery_match": "manual",
+      "walkthroughs": [],
+      "walkthrough_available": false,
+      "activity_at": "2026-12-02T10:00:09Z",
+      "scope": {
+        "title": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "ui": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "dialogue": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "image": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "video": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        }
+      },
+      "changelog": [],
+      "metadata_source": "https://github.com/Dollars-Archive/io-ps2-kr-patch/blob/main/README.md",
+      "downloads_current": 0,
+      "downloads_carried": 0,
+      "download_ledger": {},
+      "cover": "covers/io-ps2-kr-patch.webp",
+      "cover_source": "https://psxdatacenter.com/psx2/images2/covers/GN-05015/GN-05015-F-ALL.html",
+      "cover_revision": "0d8edb41f4da"
     },
     {
       "repo": "g-senjou-no-maou-steam-kr-patch",
