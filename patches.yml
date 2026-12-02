@@ -1,3 +1,13 @@
+io-ps2-kr-patch:
+  status: wip
+  discovery: platforms/ps2/games/io.md
+  facts_source: https://regista.co.jp/products/io_rev2-2/
+  cover: https://raw.githubusercontent.com/Dollars-Archive/io-ps2-kr-patch/main/assets/cover.webp
+  cover_source: https://psxdatacenter.com/psx2/images2/covers/GN-05015/GN-05015-F-ALL.html
+  cover_type: Box - Front
+  cover_region: Japan
+  cover_caption: PS2 일본 초회한정판 앞표지 (GN-05015)
+
 g-senjou-no-maou-steam-kr-patch:
   status: wip
   cover: https://raw.githubusercontent.com/Dollars-Archive/g-senjou-no-maou-steam-kr-patch/main/assets/cover.webp
