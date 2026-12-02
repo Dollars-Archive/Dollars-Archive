@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:00:29Z",
+  "generated_at": "2026-12-02T10:08:22Z",
   "summary": {
     "total": 20,
     "released": 0,
@@ -1057,15 +1057,15 @@
       "developer": "Regista",
       "publisher": "GN Software",
       "playtime": "약 40~45시간",
-      "edition": "PlayStation 2 일본판 (실제 원본 디스크 판본 확인 대기)",
+      "edition": "PlayStation 2 일본판 (NTSC-J)",
       "release_jp": "2006-01-26",
-      "product_id": "",
-      "base_update": "",
+      "product_id": "SLPM-66272",
+      "base_update": "VER 1.02 (SYSTEM.CNF)",
       "note": "",
       "cover_caption": "PS2 일본 초회한정판 앞표지 (GN-05015)",
       "status": "wip",
       "description": "PlayStation 2용 I/O (아이오) 비공식 한국어화 작업 기록",
-      "pushed_at": "2026-12-02T10:00:09Z",
+      "pushed_at": "2026-12-02T10:08:06Z",
       "stars": 0,
       "url": "https://github.com/Dollars-Archive/io-ps2-kr-patch",
       "has_pages": false,
@@ -1084,7 +1084,7 @@
       "discovery_match": "manual",
       "walkthroughs": [],
       "walkthrough_available": false,
-      "activity_at": "2026-12-02T10:00:09Z",
+      "activity_at": "2026-12-02T10:08:06Z",
       "scope": {
         "title": {
           "state": "none",
