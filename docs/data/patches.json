@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:17:35Z",
+  "generated_at": "2026-12-02T14:19:53Z",
   "summary": {
     "total": 20,
     "released": 0,
@@ -1170,24 +1170,27 @@
           "since": null
         },
         "ui": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-02)"
         },
         "dialogue": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-02)"
         },
         "image": {
-          "state": "none",
-          "status": "미작업",
+          "state": "done",
+          "status": "완료",
           "since": null
         },
         "video": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-02)"
         }
       },
       "changelog": [],
