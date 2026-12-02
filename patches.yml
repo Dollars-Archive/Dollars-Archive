@@ -10,6 +10,10 @@ io-ps2-kr-patch:
 
 g-senjou-no-maou-steam-kr-patch:
   status: completed
+  confirmed_scope_status: done
+  confirmed_scope_source: 사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-02)
+  confirmed_image_status: done
+  confirmed_image_source: 사용자 이미지 완료 확인 (2026-12-02)
   cover: https://raw.githubusercontent.com/Dollars-Archive/g-senjou-no-maou-steam-kr-patch/main/assets/cover.webp
   cover_source: https://store.steampowered.com/app/377670/
   cover_type: Steam library capsule
