@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T15:52:58Z",
+  "generated_at": "2026-12-03T12:32:36Z",
   "summary": {
     "total": 21,
     "released": 0,
-    "wip": 2,
-    "completed": 19,
+    "wip": 0,
+    "completed": 21,
     "downloads": 2850
   },
   "library_count": 7,
@@ -1063,7 +1063,7 @@
       "base_update": "v1.0.0",
       "note": "",
       "cover_caption": "Nintendo Switch 일본 일반판 앞표지 (HAC-P-BTXUA)",
-      "status": "wip",
+      "status": "completed",
       "description": "Nintendo Switch판 마미야 비공식 한국어화 작업 기록",
       "pushed_at": "2026-12-02T15:52:34Z",
       "stars": 0,
@@ -1092,24 +1092,27 @@
           "since": null
         },
         "ui": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
         },
         "dialogue": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
         },
         "image": {
-          "state": "none",
-          "status": "미작업",
+          "state": "done",
+          "status": "완료",
           "since": null
         },
         "video": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
         }
       },
       "changelog": [],
@@ -1140,7 +1143,7 @@
       "base_update": "VER 1.02 (SYSTEM.CNF)",
       "note": "",
       "cover_caption": "PS2 일본 초회한정판 앞표지 (GN-05015)",
-      "status": "wip",
+      "status": "completed",
       "description": "PlayStation 2용 I/O (아이오) 비공식 한국어화 작업 기록",
       "pushed_at": "2026-12-02T10:08:06Z",
       "stars": 0,
@@ -1160,7 +1163,7 @@
       "discovery": "platforms/ps2/games/io.md",
       "discovery_match": "manual",
       "walkthroughs": [],
-      "walkthrough_available": false,
+      "walkthrough_available": true,
       "activity_at": "2026-12-02T10:08:06Z",
       "scope": {
         "title": {
@@ -1169,24 +1172,33 @@
           "since": null
         },
         "ui": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
         },
         "dialogue": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
         },
         "image": {
-          "state": "none",
-          "status": "미작업",
+          "state": "done",
+          "status": "완료",
           "since": null
         },
         "video": {
-          "state": "none",
-          "status": "미작업",
-          "since": null
+          "state": "done",
+          "status": "완료",
+          "since": null,
+          "source": "사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)"
+        },
+        "hd_texture": {
+          "state": "done",
+          "status": "팩 있음",
+          "since": null,
+          "source": "사용자 HD 팩 완료 확인 (2026-12-03)"
         }
       },
       "changelog": [],
