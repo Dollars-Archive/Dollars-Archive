@@ -1,5 +1,9 @@
 mamiya-switch-kr-patch:
-  status: wip
+  status: completed
+  confirmed_scope_status: done
+  confirmed_scope_source: 사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)
+  confirmed_image_status: done
+  confirmed_image_source: 사용자 이미지 완료 확인 (2026-12-03)
   discovery: platforms/switch/games/mamiya-a-shared-illusion-of-the-worlds-end.md
   facts_source: https://dramaticcreate.com/mamiya/product.html
   cover: https://cdn.suruga-ya.jp/database/pics_webp/game/109004902.jpg.webp
@@ -9,7 +13,14 @@ mamiya-switch-kr-patch:
   cover_caption: Nintendo Switch 일본 일반판 앞표지 (HAC-P-BTXUA)
 
 io-ps2-kr-patch:
-  status: wip
+  status: completed
+  confirmed_scope_status: done
+  confirmed_scope_source: 사용자 메뉴·UI·대사·영상 자막 완료 확인 (2026-12-03)
+  confirmed_image_status: done
+  confirmed_image_source: 사용자 이미지 완료 확인 (2026-12-03)
+  confirmed_walkthrough_status: done
+  confirmed_hd_texture_status: done
+  confirmed_hd_texture_source: 사용자 HD 팩 완료 확인 (2026-12-03)
   discovery: platforms/ps2/games/io.md
   facts_source: https://regista.co.jp/products/io_rev2-2/
   cover: https://raw.githubusercontent.com/Dollars-Archive/io-ps2-kr-patch/main/assets/cover.webp
