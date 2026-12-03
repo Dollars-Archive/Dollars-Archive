@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T12:32:36Z",
+  "generated_at": "2026-12-03T12:51:29Z",
   "summary": {
-    "total": 21,
+    "total": 22,
     "released": 0,
-    "wip": 0,
+    "wip": 1,
     "completed": 21,
     "downloads": 2850
   },
@@ -1043,6 +1043,81 @@
         }
       },
       "distribution_stopped": true
+    },
+    {
+      "repo": "eiyuu-senki-www-pc-kr-patch",
+      "title": "영웅전희 WWW",
+      "original": "英雄＊戦姫WWW",
+      "series": "영웅전희",
+      "platforms": [
+        "PC"
+      ],
+      "genre": "",
+      "genre_full": "",
+      "developer": "天狐 · JAST",
+      "publisher": "",
+      "playtime": "",
+      "edition": "Windows 오프라인 제품판",
+      "release_jp": "2026-05-29",
+      "product_id": "",
+      "base_update": "",
+      "note": "",
+      "cover_caption": "DLsite 일본 PC판 타이틀 아트",
+      "status": "wip",
+      "description": "영웅전희 WWW (英雄＊戦姫WWW) Windows 오프라인 제품판 한국어화 프로젝트",
+      "pushed_at": "2026-12-03T12:50:48Z",
+      "stars": 0,
+      "url": "https://github.com/Dollars-Archive/eiyuu-senki-www-pc-kr-patch",
+      "has_pages": false,
+      "topics": [
+        "kr-patch"
+      ],
+      "guide_url": "",
+      "guide_status": null,
+      "latest_release": null,
+      "downloads": 0,
+      "assets": [],
+      "tools": [],
+      "discovery": "",
+      "discovery_match": "none",
+      "walkthroughs": [],
+      "walkthrough_available": false,
+      "activity_at": "2026-12-03T12:50:48Z",
+      "scope": {
+        "title": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "ui": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "dialogue": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "image": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        },
+        "video": {
+          "state": "none",
+          "status": "미작업",
+          "since": null
+        }
+      },
+      "changelog": [],
+      "metadata_source": "https://github.com/Dollars-Archive/eiyuu-senki-www-pc-kr-patch/blob/main/README.md",
+      "downloads_current": 0,
+      "downloads_carried": 0,
+      "download_ledger": {},
+      "cover": "covers/eiyuu-senki-www-pc-kr-patch.webp",
+      "cover_source": "https://www.dlsite.com/maniax/work/=/product_id/RJ01535242.html",
+      "cover_revision": "f6f61df58e6a"
     },
     {
       "repo": "mamiya-switch-kr-patch",
@@ -2330,6 +2405,26 @@
       "repo": "Dollars-Archive-kr-localization-archive",
       "type": "no-description",
       "message": "관련 저장소 description이 비어 있습니다."
+    },
+    {
+      "repo": "eiyuu-senki-www-pc-kr-patch",
+      "type": "discovery-unmatched",
+      "message": "발굴 아카이브 자동 매칭에 실패했습니다."
+    },
+    {
+      "repo": "eiyuu-senki-www-pc-kr-patch",
+      "type": "missing-facts",
+      "message": "개발사·장르·플레이타임 중 2개 이상이 비어 있습니다."
+    },
+    {
+      "repo": "eiyuu-senki-www-pc-kr-patch",
+      "type": "readme-form-invalid",
+      "message": "게임 정보의 장르이 비어 있습니다."
+    },
+    {
+      "repo": "eiyuu-senki-www-pc-kr-patch",
+      "type": "readme-form-invalid",
+      "message": "게임 정보의 플레이타임이 비어 있습니다."
     },
     {
       "repo": "g-senjou-no-maou-steam-kr-patch",
