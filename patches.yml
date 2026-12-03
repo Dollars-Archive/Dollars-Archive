@@ -432,3 +432,19 @@ rebellions-secret-game-2nd-stage-kr-patch:
   confirmed_image_status: done
   confirmed_image_source: 사용자 이미지 완료 확인 (2026-10-24)
   note: 사용자 확인 기준 네 범위 작업 완료 (2026-10-24) · 공개 배포 파일 없음 · 공략집·HD 팩 미확인 · 플레이타임은 PSP 클리어 후기 기준
+
+eiyuu-senki-www-pc-kr-patch:
+  title: 영웅전희 WWW
+  original: 英雄＊戦姫WWW
+  series: 영웅전희
+  platforms: [PC]
+  edition: Windows 오프라인 제품판
+  developer: 天狐 · JAST
+  release_jp: "2026-05-29"
+  facts_source: https://tenco.cc/home/article/202605/8055
+  cover: https://img.dlsite.jp/modpub/images2/work/doujin/RJ01536000/RJ01535242_img_main.jpg
+  cover_source: https://www.dlsite.com/maniax/work/=/product_id/RJ01535242.html
+  cover_type: Store title art
+  cover_region: Japan
+  cover_caption: DLsite 일본 PC판 타이틀 아트
+  status: auto
