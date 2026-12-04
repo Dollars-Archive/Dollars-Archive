@@ -1,3 +1,13 @@
+kishin-houkou-demonbane-ps2-kr-patch:
+  status: wip
+  discovery: platforms/ps2/games/kishin-houkou-demonbane.md
+  facts_source: https://www.demonbane.com/game/g_040701_dx.html
+  cover: https://www.demonbane.com/game/img/g_040701_dx.jpg
+  cover_source: https://www.demonbane.com/game/g_040701_dx.html
+  cover_type: Box - Front
+  cover_region: Japan
+  cover_caption: PS2 일본 DX Pack 패키지 (SLPM-65490)
+
 mamiya-switch-kr-patch:
   status: completed
   confirmed_scope_status: done
