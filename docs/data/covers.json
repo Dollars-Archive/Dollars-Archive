@@ -56,6 +56,15 @@
     "region": "Japan",
     "fetched_at": "2026-10-04T21:34:16Z"
   },
+  "kishin-houkou-demonbane-ps2-kr-patch": {
+    "input": "https://www.demonbane.com/game/img/g_040701_dx.jpg",
+    "source_page": "https://www.demonbane.com/game/g_040701_dx.html",
+    "discovery_page": null,
+    "source_image": "https://www.demonbane.com/game/img/g_040701_dx.jpg",
+    "image_type": "Box - Front",
+    "region": "Japan",
+    "fetched_at": "2026-12-04T14:59:36Z"
+  },
   "eiyuu-senki-www-pc-kr-patch": {
     "input": "https://img.dlsite.jp/modpub/images2/work/doujin/RJ01536000/RJ01535242_img_main.jpg",
     "source_page": "https://www.dlsite.com/maniax/work/=/product_id/RJ01535242.html",
